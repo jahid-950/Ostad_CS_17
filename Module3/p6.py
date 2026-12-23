@@ -15,4 +15,7 @@ def net(s):
 
 sl = int(input("Enter your gross salary: "))
 
-print(f"\n Basic salary: {basic(sl)}\n Medical allowance: {allowances(sl)}\n House allowance: {allowances(sl)}\n Tax deductions: {deductions(sl)} \n Net Salary: {net(sl)}\n")
+print(f"\n Basic salary: {basic(sl)}\n Medical allowance: {allowances(sl)}")
+print(f"\n House allowance: {allowances(sl)}\n")
+print(f"Tax deductions: {deductions(sl)} \n Net Salary: {net(sl)}\n")
+
